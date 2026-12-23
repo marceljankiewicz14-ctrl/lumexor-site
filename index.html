@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LUMEXOR | Centrum gracza</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:radial-gradient(circle at 50% 0%,#174b83,#080d19 65%);
+ min-height:100vh;
+}
+header{
+ padding:22px 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:#080d19e8;
+ border-bottom:1px solid #24446a;
+}
+.logo{font-size:28px;font-weight:900;letter-spacing:4px}
+.logo span{color:#42e5d0}
+nav a{color:white;text-decoration:none;margin:10px;font-weight:bold}
+main{max-width:1100px;margin:auto;padding:45px 20px}
+.hero{text-align:center;padding:65px 10px}
+h1{font-size:58px;margin:12px}
+h1 span{color:#42e5d0}
+p{color:#aabbd4;line-height:1.7}
+button{
+ padding:13px 22px;border:0;border-radius:10px;
+ background:linear-gradient(100deg,#3988f5,#42c9c4);
+ color:#06101e;font-weight:bold;cursor:pointer
+}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+ gap:20px;margin-top:25px
+}
+.card{
+ background:linear-gradient(145deg,#172b47,#101a2b);
+ border:1px solid #29446b;
+ border-radius:18px;padding:25px;
+ text-align:center;
+ box-shadow:0 10px 35px #0005
+}
+.icon{font-size:65px;margin:12px}
+h2{margin-top:55px}
+.card button{margin-top:12px}
+footer{text-align:center;padding:30px;color:#8296b5}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">LUME<span>X</span>OR</div>
+ <nav>
+  <a href="#skrzynki">Skrzynki</a>
+  <a href="#upgrader">Upgrader</a>
+  <a href="#ekwipunek">Ekwipunek</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <p>WITAJ W CENTRUM GRACZA</p>
+ <h1>Witaj w <span>LUMEXOR</span></h1>
+ <p>Otwieraj skrzynki, zdobywaj przedmioty i ulepszaj swoje zdobycze!</p>
+ <button onclick="document.getElementById('skrzynki').scrollIntoView({behavior:'smooth'})">
+ ZOBACZ SKRZYNKI
+ </button>
+</section>
+
+<h2 id="skrzynki">📦 SKRZYNKI</h2>
+<div class="grid">
+ <div class="card">
+  <div class="icon">📦</div>
+  <h3>Zwykła skrzynka</h3>
+  <p>Podstawowe przedmioty dla graczy.</p>
+  <button onclick="alert('Wkrótce dostępne!')">OTWÓRZ</button>
+ </div>
+ <div class="card">
+  <div class="icon">💎</div>
+  <h3>Skrzynka premium</h3>
+  <p>Specjalne nagrody i przedmioty.</p>
+  <button onclick="alert('Wkrótce dostępne!')">OTWÓRZ</button>
+ </div>
+ <div class="card">
+  <div class="icon">🎁</div>
+  <h3>Skrzynka eventowa</h3>
+  <p>Nagrody z wydarzeń serwerowych.</p>
+  <button onclick="alert('Wkrótce dostępne!')">OTWÓRZ</button>
+ </div>
+</div>
+
+<h2 id="upgrader">⚡ UPGRADER</h2>
+<div class="card">
+ <div class="icon">⚡</div>
+ <h3>Ulepsz swoje przedmioty</h3>
+ <p>Wybierz przedmiot i sprawdź szansę powodzenia.</p>
+ <button onclick="alert('Upgrader wkrótce dostępny!')">OTWÓRZ UPGRADER</button>
+</div>
+
+<h2 id="ekwipunek">🎒 EKWIPUNEK</h2>
+<div class="card">
+ <div class="icon">🎒</div>
+ <h3>Twój ekwipunek</h3>
+ <p>Zaloguj się, aby zobaczyć swoje przedmioty.</p>
+ <button onclick="alert('Logowanie wkrótce dostępne!')">ZALOGUJ</button>
+</div>
+
+</main>
+
+<footer>
+ LUMEXOR © 2026 | Centrum gracza
+</footer>
+
+</body>
+</html>
